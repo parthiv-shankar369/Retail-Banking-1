@@ -1,0 +1,57 @@
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f6f8;
+margin: 0;
+}
+
+
+header {
+background-color: #003366;
+color: white;
+padding: 15px;
+}
+
+
+nav a {
+color: white;
+margin-right: 15px;
+text-decoration: none;
+font-weight: bold;
+}
+.card {
+background: white;
+margin: 20px;
+padding: 20px;
+border-radius: 8px;
+}
+
+
+label {
+display: block;
+margin-top: 10px;
+}
+
+
+input, select, button {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+}
+
+
+button {
+background-color: #003366;
+color: white;
+border: none;
+cursor: pointer;
+}
+button:hover {
+background-color: #0055aa;
+}
+
+
+footer {
+text-align: center;
+padding: 10px;
+background: #ddd;
+}
